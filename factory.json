@@ -1,0 +1,22 @@
+{
+  "claude": {
+    "auth": "subscription",
+    "model": "",
+    "maxTurns": { "research": 40, "script": 40, "animation": 150, "review": 25, "analysis": 30 },
+    "timeoutMinutes": { "default": 45, "animation": 180 },
+    "maxUsdPerDay": 0
+  },
+  "limits": {
+    "maxVideosPerDay": 2,
+    "maxConcurrentJobs": 1,
+    "maxRetries": 2,
+    "elevenlabsMaxCharactersPerMonth": 0
+  },
+  "scheduler": {
+    "developmentGraceHours": 6,
+    "publishGraceMinutes": 90,
+    "scheduledLookaheadHours": 72,
+    "minPublishLeadMinutes": 15,
+    "analysisGraceHours": 12
+  }
+}

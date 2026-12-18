@@ -1,0 +1,12 @@
+{
+  "format": "shorts",
+  "summary": "MOCK sample storyboard (offline demo). Shows the multiply-by-11 trick on two examples.",
+  "scenes": [
+    { "id": "s1", "narration": "Can you multiply 23 by 11 in your head, in under two seconds?", "visual": "Big equation 23 × 11 = ? pops in.", "onScreenText": "23 × 11 = ?", "style": "pop" },
+    { "id": "s2", "narration": "Here is the trick. Take the two digits, two and three, and pull them apart.", "visual": "The digits 2 and 3 slide apart leaving a gap.", "onScreenText": "2 _ 3", "style": "slide" },
+    { "id": "s3", "narration": "Now add them together. Two plus three is five.", "visual": "Addition types out.", "onScreenText": "2 + 3 = 5", "style": "type" },
+    { "id": "s4", "narration": "Drop the five in the middle. Two, five, three. So 23 times 11 is 253.", "visual": "The 5 drops into the gap; answer reveal.", "onScreenText": "253!", "style": "pop" },
+    { "id": "s5", "narration": "If the digits add up to more than nine, carry the one. Try 87 times 11.", "visual": "Second example with a twist: the sum overflows.", "onScreenText": "87 × 11 = ?", "style": "slide" },
+    { "id": "s6", "narration": "Eight plus seven is fifteen. Carry the one into the eight, and you get 957.", "visual": "15 splits; the 1 carries into the 8; answer reveal.", "onScreenText": "957!", "style": "pop" }
+  ]
+}

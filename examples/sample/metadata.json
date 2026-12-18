@@ -1,0 +1,12 @@
+{
+  "title": "Multiply Any Two-Digit Number by 11 in 2 Seconds",
+  "description": "MOCK sample metadata (offline demo).\n\nThe trick: split the two digits, add them, and put the sum in the middle. 23 × 11 = 253. If the sum is 10 or more, carry the 1: 87 × 11 = 957.\n\n#shorts #math #mentalmath",
+  "tags": ["math tricks", "mental math", "multiply by 11"],
+  "hashtags": ["#shorts", "#math", "#mentalmath"],
+  "pinnedComment": "Try 64 × 11 in your head. What did you get?",
+  "categoryId": "27",
+  "topicCategory": "arithmetic shortcut",
+  "hookType": "challenge question",
+  "scriptApproach": "worked example + twist example",
+  "estimatedSeconds": 30
+}

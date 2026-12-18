@@ -1,0 +1,6 @@
+[
+  { "claim": "23 times 11 is 253", "expr": "23 * 11", "expected": 253 },
+  { "claim": "Two plus three is five", "expr": "2 + 3", "expected": 5 },
+  { "claim": "87 times 11 is 957", "expr": "87 * 11", "expected": 957 },
+  { "claim": "Eight plus seven is fifteen", "expr": "8 + 7", "expected": 15 }
+]

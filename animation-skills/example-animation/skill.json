@@ -1,0 +1,8 @@
+{
+  "description": "Kinetic text cards rendered offline by render.ts (pure Node + ffmpeg). No fonts, no network.",
+  "allowedBash": [
+    "node animation-skills/example-animation/render.ts *"
+  ],
+  "addDirs": [],
+  "tools": []
+}

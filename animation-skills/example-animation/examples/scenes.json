@@ -1,0 +1,9 @@
+{
+  "theme": { "background": ["#16112b", "#3a1f78"], "text": "#ffffff", "accent": "#ffd54a" },
+  "scenes": [
+    { "start": 0, "end": 2.5, "text": "23 × 11 = ?", "style": "pop" },
+    { "start": 2.5, "end": 5.0, "text": "Split it: 2 _ 3", "caption": "Keep the outer digits", "style": "slide" },
+    { "start": 5.0, "end": 7.5, "text": "2 + 3 = 5", "caption": "Add them for the middle", "style": "type" },
+    { "start": 7.5, "end": 10.0, "text": "253!", "style": "pop", "accent": "#7cf29a" }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "professor-zog",
+  "name": "Professor Zog",
+  "enabled": false,
+  "language": "English",
+  "timezone": "Asia/Kolkata",
+  "niches": ["math tricks", "mental math", "logical puzzles", "educational curiosities", "science explainers"],
+  "audience": "Curious learners (teens and adults) who enjoy quick, satisfying maths and science explanations",
+  "animationSkill": "example-animation",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "",
+    "voiceName": "Alex - Upbeat, Energetic and Clear",
+    "modelId": "eleven_multilingual_v2"
+  },
+  "youtube": {
+    "channelId": "",
+    "publishingMode": "private",
+    "allowPublicPublishing": false,
+    "categoryId": "27",
+    "madeForKids": false,
+    "containsSyntheticMedia": false,
+    "defaultTags": ["math", "mental math", "math tricks"],
+    "uploadCaptions": true
+  },
+  "formats": {
+    "shorts": { "enabled": true, "width": 1080, "height": 1920, "fps": 30, "targetSeconds": [45, 80] },
+    "longForm": { "enabled": true, "width": 1920, "height": 1080, "fps": 30, "targetSeconds": [120, 1200] }
+  },
+  "audio": { "targetLufs": -14, "truePeakDb": -1 },
+  "captions": { "srt": true, "burnIn": true },
+  "quality": { "maxSilenceSeconds": 2.5, "maxBlackSeconds": 1.5, "maxFreezeSeconds": 8 },
+  "schedule": {
+    "development": {
+      "enabled": false,
+      "shorts": { "days": ["mon", "wed", "fri"], "time": "06:00", "count": 1 },
+      "longForm": { "days": ["sat"], "time": "06:00", "count": 1 }
+    },
+    "publishing": {
+      "enabled": false,
+      "shorts": { "days": ["mon", "wed", "fri"], "times": ["08:00"] },
+      "longForm": { "days": ["sun"], "times": ["09:00"] }
+    },
+    "analysis": { "enabled": false, "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"], "time": "21:00" }
+  },
+  "approval": { "script": true, "video": true },
+  "learning": { "enabled": true, "autoApplyMinorChanges": false },
+  "analytics": { "includeRevenue": false }
+}

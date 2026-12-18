@@ -1,0 +1,36 @@
+{
+  "id": "_template",
+  "name": "{{CHANNEL_NAME}}",
+  "enabled": false,
+  "language": "English",
+  "timezone": "UTC",
+  "niches": [],
+  "audience": "",
+  "animationSkill": "example-animation",
+  "voice": { "provider": "elevenlabs", "voiceId": "", "modelId": "eleven_multilingual_v2" },
+  "youtube": {
+    "channelId": "",
+    "publishingMode": "private",
+    "allowPublicPublishing": false,
+    "categoryId": "27",
+    "madeForKids": false,
+    "containsSyntheticMedia": false,
+    "defaultTags": [],
+    "uploadCaptions": true
+  },
+  "formats": {
+    "shorts": { "enabled": true, "width": 1080, "height": 1920, "fps": 30, "targetSeconds": [30, 70] },
+    "longForm": { "enabled": false, "width": 1920, "height": 1080, "fps": 30, "targetSeconds": [240, 900] }
+  },
+  "audio": { "targetLufs": -14, "truePeakDb": -1 },
+  "captions": { "srt": true, "burnIn": false },
+  "quality": { "maxSilenceSeconds": 2.5, "maxBlackSeconds": 1.5, "maxFreezeSeconds": 8 },
+  "schedule": {
+    "development": { "enabled": false, "shorts": { "days": ["mon", "wed", "fri"], "time": "06:00", "count": 1 } },
+    "publishing": { "enabled": false, "shorts": { "days": ["mon", "wed", "fri"], "times": ["18:00"] } },
+    "analysis": { "enabled": false, "days": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"], "time": "21:00" }
+  },
+  "approval": { "script": true, "video": true },
+  "learning": { "enabled": true, "autoApplyMinorChanges": false },
+  "analytics": { "includeRevenue": false }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "youtube-factory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code-powered YouTube production framework: research, script, voice, animation, QC, publishing, analytics, self-improvement.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "yf": "node --disable-warning=ExperimentalWarning src/cli.ts",
+    "setup": "node --disable-warning=ExperimentalWarning src/cli.ts setup",
+    "channel:new": "node --disable-warning=ExperimentalWarning src/cli.ts channel:new",
+    "channel:list": "node --disable-warning=ExperimentalWarning src/cli.ts channel:list",
+    "channel:clone": "node --disable-warning=ExperimentalWarning src/cli.ts channel:clone",
+    "channel:validate": "node --disable-warning=ExperimentalWarning src/cli.ts channel:validate",
+    "youtube:connect": "node --disable-warning=ExperimentalWarning src/cli.ts youtube:connect",
+    "voices:list": "node --disable-warning=ExperimentalWarning src/cli.ts voices:list",
+    "research": "node --disable-warning=ExperimentalWarning src/cli.ts research",
+    "create": "node --disable-warning=ExperimentalWarning src/cli.ts create",
+    "status": "node --disable-warning=ExperimentalWarning src/cli.ts status",
+    "approve": "node --disable-warning=ExperimentalWarning src/cli.ts approve",
+    "revise": "node --disable-warning=ExperimentalWarning src/cli.ts revise",
+    "resume": "node --disable-warning=ExperimentalWarning src/cli.ts resume",
+    "publish": "node --disable-warning=ExperimentalWarning src/cli.ts publish",
+    "analyze": "node --disable-warning=ExperimentalWarning src/cli.ts analyze",
+    "improve": "node --disable-warning=ExperimentalWarning src/cli.ts improve",
+    "strategy:approve": "node --disable-warning=ExperimentalWarning src/cli.ts strategy:approve",
+    "report": "node --disable-warning=ExperimentalWarning src/cli.ts report",
+    "tick": "node --disable-warning=ExperimentalWarning src/cli.ts tick",
+    "demo": "node --disable-warning=ExperimentalWarning src/cli.ts demo",
+    "typecheck": "tsc -p .",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}

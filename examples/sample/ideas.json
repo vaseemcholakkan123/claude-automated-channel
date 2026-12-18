@@ -1,0 +1,7 @@
+{
+  "mock": true,
+  "ideas": [
+    { "id": "idea-mock-1", "title": "Multiply Any Two-Digit Number by 11 in 2 Seconds", "topic": "multiply by 11 trick", "format": "shorts", "hook": "Can you do 23 × 11 in two seconds?", "whyItFits": "MOCK", "creativeApproach": "MOCK", "sources": [], "complexity": "low", "risks": "carry case must be shown", "similarity": "none", "score": 7 },
+    { "id": "idea-mock-2", "title": "Square Any Number Ending in 5", "topic": "squaring numbers ending in 5", "format": "shorts", "hook": "65 squared in one second?", "whyItFits": "MOCK", "creativeApproach": "MOCK", "sources": [], "complexity": "low", "risks": "none", "similarity": "none", "score": 6 }
+  ]
+}

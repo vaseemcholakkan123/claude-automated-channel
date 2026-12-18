@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+# generated production data, analytics and logs
+data/*
+!data/.gitkeep
+# private brand assets (keep them local; commit only what you are allowed to share)
+channels/*/assets/private/
+# credentials must never live in the repo
+**/token.json
+**/client_secret*.json
+*.pem
+.DS_Store
+*.tmp
